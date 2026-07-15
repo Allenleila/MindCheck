@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MindCheck</string>
+    <string name="accessibility_description">MindCheck 使用辅助功能来监测受控应用的启动，帮助你保持专注。</string>
+</resources>

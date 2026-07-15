@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    【核心配置】
+    这里定义了服务监听哪些事件。
+    重点对比 GitHub 项目中的：
+    1. accessibilityEventTypes: 监听什么事件（窗口变化、点击等）
+    2. accessibilityFlags: 标志位
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagDefault"
+    android:description="@string/accessibility_description"
+    android:notificationTimeout="100" />
